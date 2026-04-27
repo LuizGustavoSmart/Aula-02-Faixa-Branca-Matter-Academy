@@ -1,0 +1,1653 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>AI Next · Faixa Branca · Aula 02</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="deck.css">
+<script src="deck-stage.js"></script>
+</head>
+<body style="margin:0;background:#1A1F27;">
+<template id="__bundler_thumbnail" data-bg-color="#0B0D10">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0B0D10"/>
+    <circle cx="980" cy="160" r="340" fill="#CCFC00" opacity="0.18"/>
+    <g transform="translate(120,240)">
+      <text x="0" y="0" fill="#F5F7F5" font-family="system-ui,sans-serif" font-weight="300" font-size="120">Aula 02</text>
+      <text x="0" y="140" fill="#CCFC00" font-family="system-ui,sans-serif" font-weight="900" font-size="140">IA Generativa</text>
+      <text x="0" y="230" fill="#F5F7F5" font-family="system-ui,sans-serif" font-style="italic" font-weight="300" font-size="70" opacity="0.7">AI Next · Matter Academy</text>
+    </g>
+  </svg>
+</template>
+
+<deck-stage width="1920" height="1080">
+
+<!-- 01 · CAPA -->
+<section class="slide ink" data-screen-label="01 Capa">
+  <div class="green-glow" style="right:-220px;top:-120px;width:960px;height:960px;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup" style="gap:32px;">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy" style="height:88px;">
+      <span class="divider" style="height:64px;"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next" style="height:88px;">
+    </div>
+  </div>
+
+  <div class="body between" style="top:200px; bottom:160px;">
+    <div>
+      <div class="eyebrow" style="color:var(--green);">Faixa Branca Aula 02 / 12</div>
+      <h1 class="hero" style="margin-top:40px; font-size:200px; max-width:14ch;">
+        <em>Introdução</em><br>
+        à <span style="color:var(--paper); font-weight:800; letter-spacing:-0.045em;">IA</span><br>
+        <span class="b">Generativa.</span>
+      </h1>
+    </div>
+  </div>
+</section>
+
+
+<!-- 02 · RECAP AULA 01 -->
+<section class="slide cream" data-screen-label="02 Recap Aula 01">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">02 · de onde viemos</span>
+  </div>
+
+  <div class="body" style="top:180px;">
+    <div class="eyebrow">O que vimos na primeira aula</div>
+    <h2 class="section" style="max-width:22ch; margin-bottom:56px;">
+      Antes de avançar,<br>
+      vamos <span class="b">relembrar.</span>
+    </h2>
+
+    <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:28px 56px; max-width:1700px;">
+      <div style="display:flex; gap:28px; align-items:flex-start;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:84px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">01</div>
+        <div style="padding-top:8px;">
+          <h4 style="font-family:var(--font-display); font-weight:600; font-size:28px; line-height:1.2; color:var(--slate); margin:0 0 10px 0; letter-spacing:-0.015em;">O que é AI</h4>
+          <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Tecnologia de <b>propósito geral</b> comparada à eletricidade ou ao fogo.</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:28px; align-items:flex-start;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:84px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">02</div>
+        <div style="padding-top:8px;">
+          <h4 style="font-family:var(--font-display); font-weight:600; font-size:28px; line-height:1.2; color:var(--slate); margin:0 0 10px 0; letter-spacing:-0.015em;">Definição atual</h4>
+          <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Sistemas capazes de <b>aprender, raciocinar, resolver problemas</b>, perceber e compreender linguagem.</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:28px; align-items:flex-start;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:84px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">03</div>
+        <div style="padding-top:8px;">
+          <h4 style="font-family:var(--font-display); font-weight:600; font-size:28px; line-height:1.2; color:var(--slate); margin:0 0 10px 0; letter-spacing:-0.015em;">As 3 ondas</h4>
+          <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">GOFAI → Expert Systems → <b>Machine Learning / Deep Learning</b>.</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:28px; align-items:flex-start;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:84px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">04</div>
+        <div style="padding-top:8px;">
+          <h4 style="font-family:var(--font-display); font-weight:600; font-size:28px; line-height:1.2; color:var(--slate); margin:0 0 10px 0; letter-spacing:-0.015em;">O papel da AI hoje</h4>
+          <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Aplicada em diferentes contextos, mas <b>ainda em evolução</b>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy · ia next</span>
+    <span class="page">02 / 30</span>
+  </div>
+</section>
+
+
+<!-- 03 · AGENDA DA AULA 02 -->
+<section class="slide" data-screen-label="03 Agenda">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">03 · agenda de hoje</span>
+  </div>
+
+  <div class="body" style="top:180px;">
+    <div class="eyebrow">Os próximos 60 minutos</div>
+    <h2 class="section" style="max-width:22ch; margin-bottom:48px;">
+      O que vamos <span class="b">ver</span> hoje.
+    </h2>
+
+    <div>
+      <div class="agenda-row">
+        <div class="idx active">01</div>
+        <div class="ttl">Os <em>7 padrões</em> da IA como ela já se aplica no mundo real</div>
+      </div>
+      <div class="agenda-row">
+        <div class="idx">02</div>
+        <div class="ttl">IA Generativa <em>o que é</em> e como funciona</div>
+      </div>
+      <div class="agenda-row">
+        <div class="idx">03</div>
+        <div class="ttl">ChatGPT · <em>decifrando o GPT</em></div>
+      </div>
+      <div class="agenda-row">
+        <div class="idx">04</div>
+        <div class="ttl">Avanços recentes · evolução e <em>impacto na produtividade</em></div>
+      </div>
+      <div class="agenda-row">
+        <div class="idx">05</div>
+        <div class="ttl">Tour no ChatGPT · <em>18 dicas</em> para usar a ferramenta</div>
+      </div>
+      <div class="agenda-row">
+        <div class="idx">06</div>
+        <div class="ttl">Atividade prática · <em>experimentar no dia a dia</em></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">03 / 30</span>
+  </div>
+</section>
+
+
+<!-- 04 · DIVIDER CAPÍTULO 01 7 PADRÕES -->
+<section class="slide dark" data-screen-label="04 Capítulo 01">
+  <img src="assets/cubes.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;">
+  <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(11,13,16,0.85) 0%, rgba(11,13,16,0.4) 60%, transparent 100%);"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.6);">capítulo 01 de 05</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green); margin-bottom:48px;">Capítulo 01</div>
+    <h1 class="hero" style="font-size:200px; max-width:14ch;">
+      Como a <span class="b">IA</span><br>
+      <em>se aplica no</em><br>
+      <span style="color:var(--paper); font-weight:800; letter-spacing:-0.045em;">mundo real?</span>
+    </h1>
+  </div>
+
+  <div class="chrome-bot" style="color:rgba(245,247,245,.5);">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">04 / 30</span>
+  </div>
+</section>
+
+
+<!-- 05 · OS 7 PADRÕES OVERVIEW -->
+<section class="slide cream" data-screen-label="05 Os 7 Padrões">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">05 · os 7 padrões da ia</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 5fr 7fr; gap:64px; align-items:center;">
+
+    <!-- LEFT — title & context -->
+    <div>
+      <div class="eyebrow">Mapa de aplicações</div>
+      <h2 class="section" style="margin-bottom:32px;">
+        Os <span class="b">7</span><br>
+        <em>padrões</em><br>
+        da <span class="b">IA.</span>
+      </h2>
+      <p class="lead" style="color:var(--slate-500); font-size:22px; line-height:1.5; margin-bottom:32px; max-width:30em;">
+        Sete formas distintas de aplicar IA no mundo real. <b>A IA Generativa atravessa vários deles</b> — e amplia as possibilidades de cada um.
+      </p>
+      <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">
+        Fonte · Cognilytica / Forbes
+      </div>
+    </div>
+
+    <!-- RIGHT — 7-pattern wheel -->
+    <div style="display:flex; align-items:center; justify-content:center;">
+      <svg viewBox="0 0 800 800" style="width:100%; max-width:780px; height:auto; display:block;">
+        <defs>
+          <filter id="iconShadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0B0D10" flood-opacity="0.18"/>
+          </filter>
+        </defs>
+
+        <!-- 7 wedges (clockwise from 12 o'clock) -->
+        <g>
+          <!-- 1 · Reconhecimento (pink) -->
+          <path d="M 400 400 L 400 80 A 320 320 0 0 1 650.18 200.48 Z" fill="#E91E63"/>
+          <!-- 2 · Conversação (green) -->
+          <path d="M 400 400 L 650.18 200.48 A 320 320 0 0 1 711.97 471.20 Z" fill="#7CB342"/>
+          <!-- 3 · Decisões Preditivas (orange) -->
+          <path d="M 400 400 L 711.97 471.20 A 320 320 0 0 1 538.85 688.29 Z" fill="#F57C00"/>
+          <!-- 4 · Sistemas Orientados a Metas (purple) -->
+          <path d="M 400 400 L 538.85 688.29 A 320 320 0 0 1 261.15 688.29 Z" fill="#7B3FB6"/>
+          <!-- 5 · Sistemas Autônomos (dark blue) -->
+          <path d="M 400 400 L 261.15 688.29 A 320 320 0 0 1 88.03 471.20 Z" fill="#234A7E"/>
+          <!-- 6 · Padrões e Anomalias (teal) -->
+          <path d="M 400 400 L 88.03 471.20 A 320 320 0 0 1 149.82 200.48 Z" fill="#1F8F94"/>
+          <!-- 7 · Hiper-Personalização (aqua) -->
+          <path d="M 400 400 L 149.82 200.48 A 320 320 0 0 1 400 80 Z" fill="#3FBFB0"/>
+        </g>
+
+        <!-- Center white disc -->
+        <circle cx="400" cy="400" r="118" fill="#FFFFFF" stroke="#E4E8ED" stroke-width="1.5"/>
+
+        <!-- Center label -->
+        <g font-family="JetBrains Mono, monospace" font-weight="700" fill="#0B0D10" text-anchor="middle" letter-spacing="2.5">
+          <text x="400" y="382" font-size="20">OS 7</text>
+          <text x="400" y="410" font-size="20">PADRÕES</text>
+          <text x="400" y="438" font-size="20">DA IA</text>
+        </g>
+
+        <!-- Wedge labels (white) -->
+        <g font-family="Söhne, system-ui, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+          <!-- 1 · Reconhecimento -->
+          <text x="491" y="217" font-size="22">Reconhecimento</text>
+
+          <!-- 2 · Conversação e Interação Humana -->
+          <text x="605" y="335" font-size="20">
+            <tspan x="605" dy="0">Conversação</tspan>
+            <tspan x="605" dy="26">e Interação</tspan>
+            <tspan x="605" dy="26">Humana</tspan>
+          </text>
+
+          <!-- 3 · Decisões Preditivas e Analíticas -->
+          <text x="564" y="513" font-size="20">
+            <tspan x="564" dy="0">Decisões</tspan>
+            <tspan x="564" dy="26">Preditivas</tspan>
+            <tspan x="564" dy="26">e Analíticas</tspan>
+          </text>
+
+          <!-- 4 · Sistemas Orientados a Metas -->
+          <text x="400" y="588" font-size="20">
+            <tspan x="400" dy="0">Sistemas</tspan>
+            <tspan x="400" dy="26">Orientados</tspan>
+            <tspan x="400" dy="26">a Metas</tspan>
+          </text>
+
+          <!-- 5 · Sistemas Autônomos -->
+          <text x="236" y="500" font-size="22">
+            <tspan x="236" dy="0">Sistemas</tspan>
+            <tspan x="236" dy="28">Autônomos</tspan>
+          </text>
+
+          <!-- 6 · Padrões e Anomalias -->
+          <text x="195" y="345" font-size="22">
+            <tspan x="195" dy="0">Padrões e</tspan>
+            <tspan x="195" dy="28">Anomalias</tspan>
+          </text>
+
+          <!-- 7 · Hiper-Personalização -->
+          <text x="309" y="217" font-size="22">
+            <tspan x="309" dy="0">Hiper-</tspan>
+            <tspan x="309" dy="28">Personalização</tspan>
+          </text>
+        </g>
+
+        <!-- Icon circles (white discs at outer edge of each wedge) -->
+        <g filter="url(#iconShadow)">
+          <!-- 1 · Reconhecimento (magnifying glass) -->
+          <circle cx="534" cy="121" r="38" fill="#FFFFFF" stroke="#E91E63" stroke-width="3"/>
+          <g transform="translate(534 121)" stroke="#E91E63" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <circle cx="-4" cy="-4" r="10"/>
+            <line x1="4" y1="4" x2="11" y2="11"/>
+          </g>
+
+          <!-- 2 · Conversação (chat bubble) -->
+          <circle cx="702" cy="331" r="38" fill="#FFFFFF" stroke="#7CB342" stroke-width="3"/>
+          <g transform="translate(702 331)" stroke="#7CB342" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M -12 -8 Q -12 -13 -7 -13 L 7 -13 Q 12 -13 12 -8 L 12 4 Q 12 9 7 9 L -2 9 L -8 14 L -8 9 Q -12 9 -12 4 Z"/>
+            <line x1="-5" y1="-2" x2="5" y2="-2"/>
+            <line x1="-5" y1="3" x2="2" y2="3"/>
+          </g>
+
+          <!-- 3 · Decisões Preditivas (bar chart + arrow) -->
+          <circle cx="642" cy="593" r="38" fill="#FFFFFF" stroke="#F57C00" stroke-width="3"/>
+          <g transform="translate(642 593)" stroke="#F57C00" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="-12" y1="10" x2="12" y2="10"/>
+            <rect x="-10" y="2"  width="5" height="8" fill="#F57C00"/>
+            <rect x="-2"  y="-3" width="5" height="13" fill="#F57C00"/>
+            <rect x="6"   y="-9" width="5" height="19" fill="#F57C00"/>
+          </g>
+
+          <!-- 4 · Sistemas Orientados a Metas (target / network) -->
+          <circle cx="400" cy="710" r="38" fill="#FFFFFF" stroke="#7B3FB6" stroke-width="3"/>
+          <g transform="translate(400 710)" stroke="#7B3FB6" stroke-width="2.5" fill="none">
+            <circle cx="0" cy="-7" r="3" fill="#7B3FB6"/>
+            <circle cx="-9" cy="6" r="3" fill="#7B3FB6"/>
+            <circle cx="9" cy="6" r="3" fill="#7B3FB6"/>
+            <line x1="0" y1="-7" x2="-9" y2="6"/>
+            <line x1="0" y1="-7" x2="9" y2="6"/>
+            <line x1="-9" y1="6" x2="9" y2="6"/>
+          </g>
+
+          <!-- 5 · Sistemas Autônomos (car) -->
+          <circle cx="158" cy="593" r="38" fill="#FFFFFF" stroke="#234A7E" stroke-width="3"/>
+          <g transform="translate(158 593)" stroke="#234A7E" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M -13 4 L -11 -2 Q -10 -6 -6 -6 L 6 -6 Q 10 -6 11 -2 L 13 4 L 13 8 L -13 8 Z" fill="#234A7E" fill-opacity="0.08"/>
+            <circle cx="-7" cy="9" r="3" fill="#FFFFFF"/>
+            <circle cx="7" cy="9" r="3" fill="#FFFFFF"/>
+          </g>
+
+          <!-- 6 · Padrões e Anomalias (fingerprint) -->
+          <circle cx="98" cy="331" r="38" fill="#FFFFFF" stroke="#1F8F94" stroke-width="3"/>
+          <g transform="translate(98 331)" stroke="#1F8F94" stroke-width="2" fill="none" stroke-linecap="round">
+            <path d="M -10 -2 Q -10 -10 0 -10 Q 10 -10 10 -2"/>
+            <path d="M -7 1 Q -7 -7 0 -7 Q 7 -7 7 1 Q 7 7 5 10"/>
+            <path d="M -4 3 Q -4 -4 0 -4 Q 4 -4 4 3 Q 3 7 1 9"/>
+            <path d="M 0 -1 L 0 6"/>
+          </g>
+
+          <!-- 7 · Hiper-Personalização (person) -->
+          <circle cx="266" cy="121" r="38" fill="#FFFFFF" stroke="#3FBFB0" stroke-width="3"/>
+          <g transform="translate(266 121)" stroke="#3FBFB0" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <circle cx="0" cy="-5" r="5" fill="#3FBFB0"/>
+            <path d="M -10 11 Q -10 2 0 2 Q 10 2 10 11" fill="#3FBFB0"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">05 / 30</span>
+  </div>
+</section>
+
+
+<!-- 06 · PADRÃO 01 RECONHECIMENTO -->
+<section class="slide" data-screen-label="06 Padrão 01 Reconhecimento">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">06 · padrão 01 · reconhecimento</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 01 · Reconhecimento</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Máquinas que<br>
+        <em>reconhecem</em><br>
+        o <span class="b">mundo.</span>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Usar aprendizado de máquina para <b>identificar e determinar objetos</b> em imagens, vídeos, áudios, textos ou outros dados não estruturados.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span>Reconhecimento, classificação e <b>análise de objetos</b></span></li>
+        <li style="font-size:17px; line-height:1.45;"><span>Reconhecimento de <b>som, áudio, texto e gestos</b></span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Imagens médicas</b> e reivindicações de seguro</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Detecção de falsificação</b></span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · DESBLOQUEIO FACIAL · OCR · <em>IMAGENS MÉDICAS</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/reconhecimento.jpeg" alt="Reconhecimento facial">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">06 / 30</span>
+  </div>
+</section>
+
+
+<!-- 07 · PADRÃO 02 CONVERSACIONAL -->
+<section class="slide cream" data-screen-label="07 Padrão 02 Conversacional">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">07 · padrão 02 · conversacional</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 02 · Conversacional</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Máquinas que<br>
+        se <span class="b">comunicam</span><br>
+        <em>como</em> nós.
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Quando máquinas e seres humanos <b>interagem por meio de formas conversacionais</b> voz, texto e imagem. Inclui chatbots, assistentes de voz e análise de sentimento.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span>Processamento de <b>Linguagem Natural (NLP)</b></span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Chatbots</b> e assistentes de voz</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span>Análise de <b>sentimento, humor e intenção</b></span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Tradução</b> automática e geração de conteúdo</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · CHATGPT · ALEXA · <em>SIRI · GOOGLE ASSISTANT</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/conversacional.jpg" alt="Chatbot conversacional em smartphone" style="object-position: 68% center;">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">07 / 30</span>
+  </div>
+</section>
+
+
+<!-- 08 · PADRÃO 03 ANÁLISE PREDITIVA -->
+<section class="slide" data-screen-label="08 Padrão 03 Análise Preditiva">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">08 · padrão 03 · análise preditiva</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 03 · Análise preditiva</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Ajuda a<br>
+        <em>tomar</em> <span class="b">melhores</span><br>
+        decisões.
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Aprende como comportamentos passados podem <b>prever resultados futuros</b>. Ajuda humanos a tomar decisões com base em padrões observados nos dados.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span><b>Previsão</b> de demanda e cenários</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Apoio à decisão</b> e pesquisa assistida</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span>Logística e <b>cadeia de suprimentos</b></span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Bancos, finanças</b> e energia</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · CRÉDITO · DEMANDA · <em>ESTOQUE · LOGÍSTICA</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/analise-preditiva.jpg" alt="Dashboard de análise preditiva">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">08 / 30</span>
+  </div>
+</section>
+
+
+<!-- 09 · PADRÃO 04 SISTEMAS ORIENTADOS A OBJETIVOS -->
+<section class="slide cream" data-screen-label="09 Padrão 04 Orientado a Objetivos">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">09 · padrão 04 · orientado a objetivos</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 04 · Sistemas orientados a objetivos</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Resolvendo<br>
+        o <span class="b">quebra-</span><br>
+        <em>cabeça.</em>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Com <b>aprendizado por reforço</b>, sistemas aprendem por tentativa e erro para encontrar soluções ideais. Aplicações: jogos, otimização de recursos, leilões em tempo real.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span><b>Jogos</b> e simulação de cenário</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Controle de semáforos</b> inteligente</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Robôs</b> e aconselhamento robótico</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Licitações e publicidade</b> em tempo real</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · ALPHAGO · OTIMIZAÇÃO · <em>JOGOS · LEILÕES</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/orientado-objetivos.png" alt="AlphaGo · IA jogando Go">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">09 / 30</span>
+  </div>
+</section>
+
+
+<!-- 10 · PADRÃO 05 SISTEMAS AUTÔNOMOS -->
+<section class="slide" data-screen-label="10 Padrão 05 Sistemas Autônomos">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">10 · padrão 05 · sistemas autônomos</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 05 · Sistemas autônomos</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Reduzindo o<br>
+        <em>trabalho</em><br>
+        <span class="b">manual.</span>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Softwares e máquinas capazes de executar tarefas e <b>atingir objetivos com mínima intervenção humana</b>. Carros, barcos, aviões, automação de processos e decisões autônomas.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span><b>Veículos autônomos</b> e drones</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Robôs colaborativos</b> (cobots)</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span>Processos autônomos de <b>negócios</b> (RPA)</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Decisões autônomas</b> e logística autônoma</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Varejo autônomo</b> (Amazon Go)</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · WAYMO · TESLA AUTOPILOT · <em>DRONES · RPA</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/autonomos.jpg" alt="Carro autônomo Waymo">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">10 / 30</span>
+  </div>
+</section>
+
+
+<!-- 11 · PADRÃO 06 PADRÕES E ANOMALIAS -->
+<section class="slide cream" data-screen-label="11 Padrão 06 Padrões e Anomalias">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">11 · padrão 06 · padrões e anomalias</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 06 · Identificando padrões e anomalias</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        O que <em>combina</em><br>
+        e o que<br>
+        <span class="b">não combina.</span>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Usam aprendizado de máquina para <b>identificar padrões e detectar anomalias</b>, como fraudes ou riscos. Ajudam a corrigir erros humanos e prever palavras na escrita.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span><b>Detecção de fraude</b> e risco</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Diagnóstico médico</b> e detecção de anomalias em exames</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Detecção e correção</b> automática de erros</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Monitoramento</b> inteligente e texto preditivo</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · FRAUDE · TEXTO PREDITIVO · <em>DIAGNÓSTICO · MONITORAMENTO</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/anomalias.png" alt="IA identificando anomalias em exames médicos" style="object-position: right center;">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">11 / 30</span>
+  </div>
+</section>
+
+
+<!-- 12 · PADRÃO 07 HIPERPERSONALIZAÇÃO -->
+<section class="slide" data-screen-label="12 Padrão 07 Hiperpersonalização">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">12 · padrão 07 · hiperpersonalização</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 6fr 6fr; gap:64px; align-items:center;">
+    <div>
+      <div class="eyebrow">Padrão 07 · Hiperpersonalização</div>
+      <h1 class="title" style="margin-bottom:28px; font-size:96px;">
+        Cada cliente<br>
+        é um<br>
+        <span class="b">indivíduo.</span>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:21px; line-height:1.5; margin-bottom:32px; max-width:32em;">
+        Desenvolve um <b>perfil de cada indivíduo</b> e faz com que esse perfil aprenda e se adapte com o tempo: conteúdo relevante, recomendações de produtos e ofertas personalizadas.
+      </p>
+      <ul class="checks" style="gap:12px; margin-bottom:32px;">
+        <li style="font-size:17px; line-height:1.45;"><span><b>Perfil de cliente</b> e comportamento</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Sistemas de recomendação</b> de conteúdo</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Publicidade</b> hiperpersonalizada</span></li>
+        <li style="font-size:17px; line-height:1.45;"><span><b>Medicina, finanças e seguros</b> personalizados</span></li>
+      </ul>
+      <div style="font-family:var(--font-mono); font-size:13px; color:var(--slate-400); letter-spacing:0.14em;">
+        EX · NETFLIX · SPOTIFY · <em>AMAZON · INSTAGRAM</em>
+      </div>
+    </div>
+
+    <div class="img-well" style="aspect-ratio: 4/5; width:100%;">
+      <img src="images/hiperpersonalizacao.jpeg" alt="Recomendações personalizadas Netflix">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">12 / 30</span>
+  </div>
+</section>
+
+
+<!-- 13 · STATEMENT IA GENERATIVA ATRAVESSA OS PADRÕES -->
+<section class="slide ink" data-screen-label="13 IA Generativa atravessa padrões">
+  <div class="green-glow" style="left:50%; top:50%; width:1100px; height:1100px; transform:translate(-50%,-50%); opacity:0.55;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.6);">13 · ponte para o próximo capítulo</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green); margin-bottom:40px;">A nova fronteira</div>
+    <h1 class="hero" style="font-size:140px; max-width:22ch; line-height:1.05;">
+      A <span class="b">IA Generativa</span><br>
+      <em>atravessa</em> vários padrões<br>
+      e <span class="g">amplia</span> suas possibilidades.
+    </h1>
+  </div>
+
+  <div class="chrome-bot" style="color:rgba(245,247,245,.5);">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">13 / 30</span>
+  </div>
+</section>
+
+
+<!-- 14 · DIVIDER CAPÍTULO 02 IA GENERATIVA -->
+<section class="slide dark" data-screen-label="14 Capítulo 02">
+  <img src="assets/pyramids.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.55;">
+  <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(66,77,94,0.8) 0%, rgba(66,77,94,0.3) 60%, transparent 100%);"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.6);">capítulo 02 de 05</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green); margin-bottom:48px;">Capítulo 02</div>
+    <h1 class="hero" style="font-size:200px; max-width:14ch;">
+      O que é <em>IA</em><br>
+      <span class="b">Generativa?</span>
+    </h1>
+  </div>
+
+  <div class="chrome-bot" style="color:rgba(245,247,245,.5);">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">14 / 30</span>
+  </div>
+</section>
+
+
+<!-- 15 · DEFINIÇÃO IA GENERATIVA -->
+<section class="slide" data-screen-label="15 Definição IA Generativa">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">15 · definição</span>
+  </div>
+
+  <div class="body" style="top:180px; display:grid; grid-template-columns: 6fr 6fr; gap:80px; align-items:center;">
+    <div>
+      <div class="eyebrow">O que é</div>
+      <h1 class="title" style="margin-bottom:36px;">
+        IA capaz de<br>
+        <span class="b">criar</span><br>
+        <em>conteúdos novos.</em>
+      </h1>
+      <p class="lead" style="color:var(--slate-500); font-size:24px; line-height:1.5; margin-bottom:36px;">
+        Funciona a partir de <b>modelos treinados com grandes volumes de dados</b> e gera texto, imagem, áudio, vídeo e código a partir de uma simples instrução.
+      </p>
+      <div style="font-family:var(--font-mono); font-size:15px; letter-spacing:0.14em; color:var(--slate-400);">
+        Em resumo · cria a partir do que aprendeu
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:20px;">
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px; display:flex; flex-direction:column; gap:12px; box-shadow:0 14px 40px -28px rgba(11,13,16,0.16);">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:56px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">A</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--slate); margin:0; letter-spacing:-0.01em;">Texto</h4>
+        <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Artigos, e-mails, resumos, traduções, código.</p>
+      </div>
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px; display:flex; flex-direction:column; gap:12px; box-shadow:0 14px 40px -28px rgba(11,13,16,0.16);">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:56px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">B</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--slate); margin:0; letter-spacing:-0.01em;">Imagem</h4>
+        <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Fotos realistas, ilustrações, design e arte.</p>
+      </div>
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px; display:flex; flex-direction:column; gap:12px; box-shadow:0 14px 40px -28px rgba(11,13,16,0.16);">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:56px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">C</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--slate); margin:0; letter-spacing:-0.01em;">Áudio</h4>
+        <p style="font-size:18px; line-height:1.5; color:var(--slate-500); margin:0;">Vozes humanas, música e efeitos sonoros.</p>
+      </div>
+      <div style="background:var(--ink); border:1px solid var(--ink); border-radius:14px; padding:32px; display:flex; flex-direction:column; gap:12px; box-shadow:0 14px 40px -28px rgba(11,13,16,0.32);">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:56px; line-height:0.85; color:var(--green); letter-spacing:-0.04em;">D</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--paper); margin:0; letter-spacing:-0.01em;">Vídeo</h4>
+        <p style="font-size:18px; line-height:1.5; color:rgba(245,247,245,.78); margin:0;">Clipes realistas, animações e cenas geradas.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">15 / 30</span>
+  </div>
+</section>
+
+
+<!-- 16 · CONCEITOS-CHAVE -->
+<section class="slide cream" data-screen-label="16 Conceitos-chave">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">16 · conceitos-chave</span>
+  </div>
+
+  <div class="body" style="top:180px;">
+    <div class="eyebrow">Vocabulário essencial</div>
+    <h2 class="section" style="max-width:24ch; margin-bottom:48px;">
+      Os <span class="b">5 conceitos</span><br>
+      <em>que você precisa saber.</em>
+    </h2>
+
+    <div style="display:grid; grid-template-columns: repeat(5, 1fr); gap:20px;">
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px 28px; display:flex; flex-direction:column; gap:16px; min-height:340px;">
+        <div style="font-family:var(--font-mono); font-size:13px; letter-spacing:0.22em; text-transform:uppercase; color:var(--green); font-weight:700;">01 · Modelo</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); margin:0; line-height:1.2;">LLM</h4>
+        <p style="font-size:17px; line-height:1.5; color:var(--slate-500); margin:0;">Modelos de Linguagem que <b>entendem e geram texto</b> como ChatGPT, Claude, Gemini.</p>
+      </div>
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px 28px; display:flex; flex-direction:column; gap:16px; min-height:340px;">
+        <div style="font-family:var(--font-mono); font-size:13px; letter-spacing:0.22em; text-transform:uppercase; color:var(--green); font-weight:700;">02 · Treino</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); margin:0; line-height:1.2;">Pré-Treinamento</h4>
+        <p style="font-size:17px; line-height:1.5; color:var(--slate-500); margin:0;">Aprende padrões da linguagem e do mundo em <b>grandes volumes de dados</b>.</p>
+      </div>
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px 28px; display:flex; flex-direction:column; gap:16px; min-height:340px;">
+        <div style="font-family:var(--font-mono); font-size:13px; letter-spacing:0.22em; text-transform:uppercase; color:var(--green); font-weight:700;">03 · Unidade</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); margin:0; line-height:1.2;">Tokens</h4>
+        <p style="font-size:17px; line-height:1.5; color:var(--slate-500); margin:0;"><b>Pedaços de palavras</b> que o modelo processa para entender e gerar texto.</p>
+      </div>
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:14px; padding:32px 28px; display:flex; flex-direction:column; gap:16px; min-height:340px;">
+        <div style="font-family:var(--font-mono); font-size:13px; letter-spacing:0.22em; text-transform:uppercase; color:var(--green); font-weight:700;">04 · Entrada</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); margin:0; line-height:1.2;">Prompt</h4>
+        <p style="font-size:17px; line-height:1.5; color:var(--slate-500); margin:0;">A <b>instrução ou pergunta</b> que você faz ao modelo. É como você "programa" em linguagem natural.</p>
+      </div>
+      <div style="background:var(--ink); border:1px solid var(--ink); border-radius:14px; padding:32px 28px; display:flex; flex-direction:column; gap:16px; min-height:340px; box-shadow:0 0 48px rgba(204,252,0,0.18);">
+        <div style="font-family:var(--font-mono); font-size:13px; letter-spacing:0.22em; text-transform:uppercase; color:var(--green); font-weight:700;">05 · Mecânica</div>
+        <h4 style="font-family:var(--font-display); font-weight:800; font-size:28px; color:var(--paper); margin:0; line-height:1.2;">Raciocínio<br>estatístico</h4>
+        <p style="font-size:17px; line-height:1.5; color:rgba(245,247,245,.85); margin:0;">Não "entende" como humanos <b style="color:var(--green);">prevê a próxima palavra</b> com base em probabilidades matemáticas.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">16 / 30</span>
+  </div>
+</section>
+
+
+<!-- 17 · CITAÇÃO DORA KAUFMAN -->
+<section class="slide" data-screen-label="17 Citação Dora Kaufman">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">17 · perspectiva</span>
+  </div>
+
+  <div class="body" style="display:grid; grid-template-columns: 5fr 7fr; gap:80px; align-items:center; top:180px;">
+    <div class="img-well" style="aspect-ratio:4/5; width:100%;">
+      <img src="images/dora-kaufman.jpeg" alt="Dora Kaufman · pesquisadora PUC-SP">
+    </div>
+    <div>
+      <div class="eyebrow">Perspectiva crítica</div>
+      <blockquote class="pull" style="font-size:60px; max-width:20ch; margin-top:24px; line-height:1.1;">
+        Os algoritmos de IA são bons em identificar <span class="accent-g">padrões estatísticos</span>, mas eles <em>não têm como saber</em> o que esses padrões significam porque estão confinados ao <span class="accent-g">"math world"</span>.
+        <cite>Dora Kaufman · PUC-SP &amp; pesquisadora dos impactos sociais da IA</cite>
+      </blockquote>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">17 / 30</span>
+  </div>
+</section>
+
+
+<!-- 18 · EXEMPLOS PROBABILIDADE NA PRÁTICA -->
+<section class="slide cream" data-screen-label="18 Exemplos probabilidade">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">18 · probabilidade na prática</span>
+  </div>
+
+  <div class="body" style="top:180px;">
+    <div class="eyebrow">Como a AI "pensa"</div>
+    <h2 class="section" style="max-width:24ch; margin-bottom:48px;">
+      A AI <em>não responde</em> —<br>
+      ela <span class="b">prevê.</span>
+    </h2>
+
+    <div style="display:grid; grid-template-columns: 7fr 5fr; gap:40px; align-items:stretch;">
+
+      <!-- Brazil/Cup chart -->
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:36px; box-shadow:0 20px 50px -30px rgba(11,13,16,0.12);">
+        <div style="display:flex; align-items:center; gap:10px; padding-bottom:16px; border-bottom:1px solid var(--slate-100); margin-bottom:24px;">
+          <div style="width:8px; height:8px; border-radius:50%; background:var(--green);"></div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-500); font-weight:600;">Prompt: "O Brasil foi campeão da Copa..."</div>
+        </div>
+
+        <div>
+          <div class="growth-row hl">
+            <div class="label" style="font-weight:700;">do Mundo</div>
+            <div class="bar"><span style="width:89%;"></span></div>
+            <div class="val">89%</div>
+          </div>
+          <div class="growth-row">
+            <div class="label">Libertadores</div>
+            <div class="bar"><span style="width:7%;"></span></div>
+            <div class="val">7%</div>
+          </div>
+          <div class="growth-row">
+            <div class="label">América</div>
+            <div class="bar"><span style="width:3%;"></span></div>
+            <div class="val">3%</div>
+          </div>
+          <div class="growth-row">
+            <div class="label">Sulamericana</div>
+            <div class="bar"><span style="width:1%;"></span></div>
+            <div class="val">1%</div>
+          </div>
+        </div>
+
+        <div style="margin-top:24px; padding-top:18px; border-top:1px solid var(--slate-100); font-family:var(--font-mono); font-size:12px; letter-spacing:0.14em; color:var(--slate-400);">
+          A AI escolhe a opção <b style="color:var(--slate);">estatisticamente mais provável</b> não a "verdadeira"
+        </div>
+      </div>
+
+      <!-- Number 42 card -->
+      <div style="background:var(--ink); border:1px solid var(--ink); border-radius:18px; padding:36px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; box-shadow:0 20px 50px -30px rgba(11,13,16,0.4); position:relative; overflow:hidden;">
+        <div class="green-glow" style="right:-100px; bottom:-100px; width:380px; height:380px; opacity:0.5;"></div>
+
+        <div style="position:relative; z-index:2;">
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--green); font-weight:700; margin-bottom:14px;">Prompt: "Escolha um número entre 0 e 100"</div>
+          <p style="font-size:18px; line-height:1.5; color:rgba(245,247,245,.8); margin:0;">Na maioria das vezes a IA escolhe o número:</p>
+        </div>
+
+        <div style="position:relative; z-index:2; text-align:center;">
+          <div style="font-family:var(--font-display); font-weight:900; font-size:280px; line-height:0.85; color:var(--green); letter-spacing:-0.06em;">42</div>
+        </div>
+
+        <div style="position:relative; z-index:2; padding-top:18px; border-top:1px solid rgba(245,247,245,0.15); font-family:var(--font-mono); font-size:11px; letter-spacing:0.18em; color:rgba(245,247,245,.55); text-transform:uppercase;">
+          Padrões estatísticos enraizados em cultura pop e dados de treino
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">18 / 30</span>
+  </div>
+</section>
+
+
+<!-- 19 · DIVIDER CAPÍTULO 03 CHATGPT -->
+<section class="slide dark" data-screen-label="19 Capítulo 03">
+  <img src="assets/cubes.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.3;">
+  <div class="green-glow" style="left:50%; top:50%; width:900px; height:900px; transform:translate(-50%,-50%); opacity:0.5;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.6);">capítulo 03 de 05</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green); margin-bottom:48px;">Capítulo 03</div>
+    <h1 class="hero" style="font-size:240px; max-width:14ch;">
+      <em>Conhecendo o</em><br>
+      <span class="b">ChatGPT.</span>
+    </h1>
+  </div>
+</section>
+
+
+<!-- 20 · CHATGPT EM POUCAS PALAVRAS -->
+<section class="slide" data-screen-label="20 ChatGPT em poucas palavras">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">20 · em poucas palavras</span>
+  </div>
+
+  <div class="body" style="top:180px; display:grid; grid-template-columns: 6fr 6fr; gap:80px; align-items:center;">
+    <div>
+      <div class="eyebrow">O que é o ChatGPT</div>
+      <h1 class="title" style="margin-bottom:36px;">
+        Em <em>poucas</em><br>
+        <span class="b">palavras.</span>
+      </h1>
+      <ul class="checks" style="margin-bottom:24px;">
+        <li style="font-size:20px; line-height:1.5;"><span>Ferramenta de IA generativa <b>criada pela OpenAI</b></span></li>
+        <li style="font-size:20px; line-height:1.5;"><span>O <b>exemplo mais popular</b> de IA Generativa</span></li>
+        <li style="font-size:20px; line-height:1.5;"><span>Capaz de <b>conversar, criar, resumir, explicar</b> e resolver tarefas</span></li>
+        <li style="font-size:20px; line-height:1.5;"><span>Baseada em modelos <b>GPT</b> (Generative Pre-trained Transformer)</span></li>
+      </ul>
+    </div>
+
+    <!-- Mock ChatGPT chat -->
+    <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; overflow:hidden; box-shadow:0 20px 50px -30px rgba(11,13,16,0.18);">
+      <!-- Browser chrome -->
+      <div style="display:flex; align-items:center; gap:8px; padding:14px 18px; background:var(--slate-50); border-bottom:1px solid var(--slate-100);">
+        <div style="width:10px; height:10px; border-radius:50%; background:var(--slate-300);"></div>
+        <div style="width:10px; height:10px; border-radius:50%; background:var(--slate-300);"></div>
+        <div style="width:10px; height:10px; border-radius:50%; background:var(--slate-300);"></div>
+        <div style="margin-left:14px; font-family:var(--font-mono); font-size:11px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">chatgpt · openai</div>
+      </div>
+      <!-- Content -->
+      <div style="padding:32px; display:flex; flex-direction:column; gap:14px;">
+        <div style="align-self:flex-end; max-width:78%; background:var(--slate); color:var(--paper); padding:14px 18px; border-radius:14px 14px 4px 14px; font-size:15px; line-height:1.45;">
+          <div style="font-size:9px; letter-spacing:0.28em; text-transform:uppercase; font-weight:600; opacity:0.55; margin-bottom:4px;">Você</div>
+          Me ajuda a escrever um e-mail profissional pedindo prazo extra para entregar um projeto?
+        </div>
+        <div style="align-self:flex-start; max-width:88%; background:var(--green-wash); border:1px solid var(--green-soft); padding:14px 18px; border-radius:14px 14px 14px 4px; font-size:15px; line-height:1.5; color:var(--slate);">
+          <div style="font-size:9px; letter-spacing:0.28em; text-transform:uppercase; font-weight:700; color:var(--ink); margin-bottom:4px;">ChatGPT</div>
+          Claro! Aqui está uma sugestão profissional e cordial: <i>"Prezado(a) [Nome], gostaria de pedir, com a sua compreensão, uma extensão de prazo para a entrega do projeto X..."</i>
+        </div>
+        <div style="align-self:flex-end; max-width:60%; background:var(--slate); color:var(--paper); padding:14px 18px; border-radius:14px 14px 4px 14px; font-size:15px; line-height:1.45;">
+          <div style="font-size:9px; letter-spacing:0.28em; text-transform:uppercase; font-weight:600; opacity:0.55; margin-bottom:4px;">Você</div>
+          Pode deixar mais direto?
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">20 / 30</span>
+  </div>
+</section>
+
+
+<!-- 21 · DECIFRANDO O GPT -->
+<section class="slide cream" data-screen-label="21 Decifrando GPT">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">21 · decifrando o gpt</span>
+  </div>
+
+  <div class="body" style="top:180px;">
+    <div class="eyebrow">O que cada letra significa</div>
+    <h2 class="section" style="max-width:22ch; margin-bottom:56px;">
+      Decifrando o nome<br>
+      <span class="b">G</span><span style="color:var(--slate-400);">·</span><span class="b">P</span><span style="color:var(--slate-400);">·</span><span class="b">T</span>.
+    </h2>
+
+    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:28px;">
+
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:44px 36px; display:flex; flex-direction:column; gap:18px; min-height:380px; position:relative; box-shadow:0 18px 40px -30px rgba(11,13,16,0.12);">
+        <div style="font-family:var(--font-display); font-weight:900; font-size:200px; line-height:0.8; color:var(--green); letter-spacing:-0.06em;">G</div>
+        <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.28em; text-transform:uppercase; color:var(--slate-400); font-weight:700;">Generative</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--slate); margin:0; line-height:1.15; letter-spacing:-0.015em;">Generativo</h4>
+        <p style="font-size:18px; line-height:1.55; color:var(--slate-500); margin:0;">Cria <b>novos conteúdos</b> a cada interação texto, imagens, código.</p>
+      </div>
+
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:44px 36px; display:flex; flex-direction:column; gap:18px; min-height:380px; position:relative; box-shadow:0 18px 40px -30px rgba(11,13,16,0.12);">
+        <div style="font-family:var(--font-display); font-weight:900; font-size:200px; line-height:0.8; color:var(--green); letter-spacing:-0.06em;">P</div>
+        <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.28em; text-transform:uppercase; color:var(--slate-400); font-weight:700;">Pre-trained</div>
+        <h4 style="font-family:var(--font-display); font-weight:700; font-size:30px; color:var(--slate); margin:0; line-height:1.15; letter-spacing:-0.015em;">Pré-treinado</h4>
+        <p style="font-size:18px; line-height:1.55; color:var(--slate-500); margin:0;">Já vem treinado em <b>grandes volumes de dados</b> livros, artigos, sites, código.</p>
+      </div>
+
+      <div style="background:var(--ink); border:1px solid var(--ink); border-radius:18px; padding:44px 36px; display:flex; flex-direction:column; gap:18px; min-height:380px; position:relative; box-shadow:0 0 60px rgba(204,252,0,0.18);">
+        <div style="font-family:var(--font-display); font-weight:900; font-size:200px; line-height:0.8; color:var(--green); letter-spacing:-0.06em;">T</div>
+        <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.28em; text-transform:uppercase; color:var(--green); font-weight:700;">Transformer</div>
+        <h4 style="font-family:var(--font-display); font-weight:800; font-size:30px; color:var(--paper); margin:0; line-height:1.15; letter-spacing:-0.015em;">Transformer</h4>
+        <p style="font-size:18px; line-height:1.55; color:rgba(245,247,245,.78); margin:0;">Arquitetura de rede neural que <b style="color:var(--green);">entende contexto e sequências</b>. A inovação que mudou tudo (2017).</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">21 / 30</span>
+  </div>
+</section>
+
+
+<!-- 22 · DIVIDER CAPÍTULO 04 RÁPIDA EVOLUÇÃO -->
+<section class="slide ink" data-screen-label="22 Capítulo 04">
+  <img src="assets/pyramids-close.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.5;">
+  <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(11,13,16,0.55) 0%, rgba(11,13,16,0.2) 55%, rgba(11,13,16,0.45) 100%);"></div>
+  <div class="green-glow" style="right:-180px; top:-120px; width:760px; height:760px; opacity:0.7;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.65);">capítulo 04 de 05</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green);">Capítulo 04</div>
+    <h1 class="hero" style="font-size:200px; max-width:14ch; color:var(--paper);">
+      A <em>rápida</em><br>
+      <span class="b">evolução</span><br>
+      da IA Generativa.
+    </h1>
+  </div>
+</section>
+
+
+<!-- 23 · LONTRA NO AVIÃO ANTES E DEPOIS -->
+<section class="slide" data-screen-label="23 Lontra no avião">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">23 · antes &amp; depois</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px;">
+    <div class="eyebrow">O mesmo prompt em diferentes momentos</div>
+    <h2 class="section" style="max-width:none; margin-bottom:32px; white-space:nowrap;">
+      <em>"Uma lontra no avião</em> usando o <span class="b">WiFi."</span>
+    </h2>
+
+    <div class="img-well" style="width:100%; aspect-ratio:auto; max-height:740px; background:var(--white); border:1px solid var(--slate-100);">
+      <img src="images/otter-evolution.png" alt="Evolução de geradores de imagem · prompt da lontra no avião · 2022 a 2025" style="object-fit:contain; background:var(--white);">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">23 / 30</span>
+  </div>
+</section>
+
+
+<!-- 24 · HUMANITY'S LAST EXAM -->
+<section class="slide cream" data-screen-label="24 Humanity's Last Exam">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">24 · humanity's last exam</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px;">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:40px; margin-bottom:32px; flex-wrap:wrap;">
+      <div style="flex:1 1 700px; min-width:0;">
+        <div class="eyebrow">Humanity's Last Exam · Artificial Analysis</div>
+        <h2 class="section" style="margin:8px 0 0 0; max-width:none;">
+          Como os modelos<br>
+          se <span class="b">comparam</span> hoje.
+        </h2>
+      </div>
+      <div style="flex:0 0 auto; max-width:520px; text-align:right;">
+        <p style="color:var(--slate-500); font-size:18px; line-height:1.5; margin:0 0 10px 0;">
+          Três dimensões que importam ao escolher um modelo: <b>inteligência, velocidade e preço</b>. O líder em uma raramente lidera nas três.
+        </p>
+        <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">
+          Fonte · artificialanalysis.ai/models
+        </div>
+      </div>
+    </div>
+
+    <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:24px; box-shadow:0 18px 40px -28px rgba(11,13,16,0.16);">
+      <img src="images/hle-benchmarks.png" alt="Comparativo de modelos · Inteligência, Velocidade e Preço" style="width:100%; height:auto; display:block; border-radius:8px;">
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">24 / 30</span>
+  </div>
+</section>
+
+
+<!-- 25 · CAPACIDADES VS HUMANO -->
+<section class="slide" data-screen-label="25 Capacidades vs Humano">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">25 · capacidades vs humano</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 5fr 7fr; gap:64px; align-items:center;">
+
+    <!-- LEFT — context -->
+    <div>
+      <div class="eyebrow">AI Index Report 2026 · Stanford HAI</div>
+      <h2 class="section" style="margin-bottom:32px;">
+        Quando a AI<br>
+        <em>cruzou</em> a <span class="b">linha</span><br>
+        <span class="b">humana.</span>
+      </h2>
+      <p class="lead" style="color:var(--slate-500); font-size:20px; line-height:1.55; margin-bottom:28px; max-width:32em;">
+        Cada curva mostra a performance da AI em um benchmark, <b>relativa ao humano (100%)</b>. Quando a linha cruza o tracejado, a AI passou a média humana naquela tarefa.
+      </p>
+
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:14px 24px; margin-bottom:28px;">
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--slate); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>Image classification</b> · 2015</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--slate); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>Reading</b> · 2017</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--slate); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>Language (MMLU)</b> · 2023</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--green); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>Competition math</b> · 2024</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--green); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>PhD-level science</b> · 2024</div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <div style="flex:0 0 auto; width:8px; height:8px; border-radius:50%; background:var(--green); margin-top:8px;"></div>
+          <div style="font-size:15px; line-height:1.4; color:var(--slate-500);"><b>SWE-bench</b> · 2025</div>
+        </div>
+      </div>
+
+      <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">
+        Fonte · hai.stanford.edu/ai-index/2026
+      </div>
+    </div>
+
+    <!-- RIGHT — chart image -->
+    <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:24px; box-shadow:0 18px 40px -28px rgba(11,13,16,0.16);">
+      <img src="images/ai-performance.png" alt="AI Index 2026 · Performance vs human baseline" style="width:100%; height:auto; display:block; border-radius:8px;">
+    </div>
+
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">25 / 30</span>
+  </div>
+</section>
+
+
+<!-- 26 · TEMPO DE RACIOCÍNIO -->
+<section class="slide cream" data-screen-label="26 Tempo de raciocínio">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">26 · adoção e mercado da ia</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:flex; flex-direction:column; gap:24px;">
+
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:40px; flex-wrap:wrap; flex:0 0 auto;">
+      <div style="flex:1 1 700px; min-width:0;">
+        <div class="eyebrow">A maior disrupção tecnológica de uma geração</div>
+        <h2 class="section" style="margin:8px 0 0 0; max-width:none; font-size:64px; line-height:1.05;">
+          A IA generativa está sendo <span class="b">adotada</span><br>
+          mais rápido que qualquer <em>tecnologia</em> anterior.
+        </h2>
+      </div>
+      <div style="flex:0 0 auto; max-width:480px; text-align:right;">
+        <p style="color:var(--slate-500); font-size:16px; line-height:1.5; margin:0 0 8px 0;">
+          Em <b>2 anos</b>, a GenAI atingiu <b>53% de adoção</b> — patamar que Internet e Computador levaram <b>quase uma década</b> para alcançar. Mercado projetado: <b>US$ 1,8 tri até 2030</b>.
+        </p>
+        <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">
+          Fontes · Stanford HAI 2026 · Statista
+        </div>
+      </div>
+    </div>
+
+    <div style="flex:1 1 0; min-height:0; display:grid; grid-template-columns: 1fr 1fr; gap:24px;">
+
+      <!-- Adoption speed chart -->
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:20px; box-shadow:0 18px 40px -28px rgba(11,13,16,0.14); display:flex; flex-direction:column; min-height:0;">
+        <div style="flex:0 0 auto; display:flex; align-items:center; gap:10px; padding-bottom:12px; border-bottom:1px solid var(--slate-100); margin-bottom:12px;">
+          <div style="width:8px; height:8px; border-radius:50%; background:var(--green);"></div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-500); font-weight:600;">Velocidade de adoção</div>
+        </div>
+        <div style="flex:1 1 0; min-height:0; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+          <img src="images/adocao-ia.png" alt="Velocidade de adoção da IA · Stanford HAI 2026" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
+        </div>
+        <div style="flex:0 0 auto; margin-top:12px; padding-top:12px; border-top:1px solid var(--slate-100); font-family:var(--font-mono); font-size:10px; letter-spacing:0.14em; color:var(--slate-400);">
+          AI INDEX REPORT 2026 · HARVARD WORKFORCE
+        </div>
+      </div>
+
+      <!-- Market projection chart -->
+      <div style="background:var(--ink); border:1px solid var(--ink); border-radius:18px; padding:20px; display:flex; flex-direction:column; min-height:0; box-shadow:0 18px 40px -28px rgba(11,13,16,0.4); position:relative; overflow:hidden;">
+        <div class="green-glow" style="right:-100px; bottom:-100px; width:380px; height:380px; opacity:0.4;"></div>
+
+        <div style="position:relative; z-index:2; flex:0 0 auto; display:flex; align-items:center; gap:10px; padding-bottom:12px; border-bottom:1px solid rgba(245,247,245,0.15); margin-bottom:12px;">
+          <div style="width:8px; height:8px; border-radius:50%; background:var(--green);"></div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:rgba(245,247,245,.7); font-weight:600;">Projeção do mercado global</div>
+        </div>
+
+        <div style="position:relative; z-index:2; flex:1 1 0; min-height:0; display:flex; align-items:center; justify-content:center; background:var(--white); border-radius:8px; padding:12px; overflow:hidden;">
+          <img src="images/projecao-mercado.jpeg" alt="Projeção mercado global de IA · US$ 1,8 trilhão até 2030" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
+        </div>
+
+        <div style="position:relative; z-index:2; flex:0 0 auto; margin-top:12px; padding-top:12px; border-top:1px solid rgba(245,247,245,0.15); font-family:var(--font-mono); font-size:10px; letter-spacing:0.14em; color:rgba(245,247,245,.55); text-transform:uppercase;">
+          STATISTA · NEXT MOVE STRATEGY · CAGR <b style="color:var(--green);">+36,6%</b>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">26 / 30</span>
+  </div>
+</section>
+
+
+<!-- 27 · DIFERENTES SISTEMAS PARA TAREFAS DIFERENTES -->
+<section class="slide" data-screen-label="27 Sistemas e capacidades">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">27 · cada modelo, sua especialidade</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px; display:grid; grid-template-columns: 4fr 8fr; gap:48px; align-items:stretch;">
+
+    <!-- LEFT — text -->
+    <div style="display:flex; flex-direction:column; justify-content:center; min-width:0;">
+      <div class="eyebrow">Tabela comparativa por tarefa</div>
+      <h2 class="section" style="margin:8px 0 32px 0; font-size:80px; line-height:1.05;">
+        Cada sistema<br>
+        é <em>bom</em> para<br>
+        algo <span class="b">diferente.</span>
+      </h2>
+      <p class="lead" style="color:var(--slate-500); font-size:20px; line-height:1.55; margin:0 0 24px 0;">
+        Comparativo entre <b>ChatGPT, Claude, Grok, Gemini, Perplexity e DeepSeek</b> por categoria de tarefa — de respostas cotidianas a controle do computador.
+      </p>
+      <p style="color:var(--slate-500); font-size:16px; line-height:1.5; margin:0 0 32px 0;">
+        Use a tabela como guia inicial: o <b>Category Leader</b> mostra qual modelo entrega melhor naquela tarefa hoje.
+      </p>
+
+      <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener" style="align-self:flex-start; display:inline-flex; align-items:center; gap:10px; padding:14px 22px; background:var(--ink); color:var(--green); border-radius:999px; text-decoration:none; font-family:var(--font-mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase; font-weight:700; box-shadow:0 12px 28px -16px rgba(11,13,16,0.32); margin-bottom:24px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        Ver Leaderboards
+      </a>
+
+      <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.18em; color:var(--slate-400); text-transform:uppercase;">
+        Fonte · artificialanalysis.ai<br>
+        Atualização contínua · benchmarks de fronteira
+      </div>
+    </div>
+
+    <!-- RIGHT — table image, max area -->
+    <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:18px; padding:14px; box-shadow:0 18px 40px -28px rgba(11,13,16,0.16); display:flex; align-items:center; justify-content:center; overflow:hidden; min-width:0;">
+      <img src="images/tabela-comparativa.png" alt="Tabela comparativa de modelos de IA por categoria de tarefa" style="max-width:100%; max-height:100%; object-fit:contain; display:block; border-radius:8px;">
+    </div>
+
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">27 / 30</span>
+  </div>
+</section>
+
+
+<!-- 28 · DIVIDER CAPÍTULO 05 TOUR + 18 DICAS -->
+<section class="slide ink" data-screen-label="28 Capítulo 05">
+  <img src="assets/pyramids.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.55;">
+  <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(11,13,16,0.55) 0%, rgba(11,13,16,0.2) 55%, rgba(11,13,16,0.5) 100%);"></div>
+  <div class="green-glow" style="left:-200px; bottom:-200px; width:900px; height:900px; opacity:0.7;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta" style="color:rgba(245,247,245,.6);">capítulo 05 de 05</span>
+  </div>
+
+  <div class="body center" style="position:relative; z-index:2;">
+    <div class="eyebrow" style="color:var(--green); margin-bottom:48px;">Capítulo 05</div>
+    <h1 class="hero" style="font-size:200px; max-width:14ch; color:var(--paper);">
+      Tour no <em>ChatGPT</em><br>
+      &amp; as <span class="b">18 dicas</span><br>
+      <em>para usar como pro.</em>
+    </h1>
+  </div>
+</section>
+
+
+<!-- 29 · ATIVIDADE PRÁTICA -->
+<section class="slide cream" data-screen-label="29 Atividade Prática">
+  <div class="chrome-top">
+    <div class="brand-lockup">
+      <img src="assets/matter-academy.png" class="logo" alt="Matter Academy">
+      <span class="divider"></span>
+      <img src="assets/ai-next.png" class="logo" alt="AI Next">
+    </div>
+    <span class="meta">29 · atividade 02</span>
+  </div>
+
+  <div class="body" style="top:180px; bottom:88px;">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:48px; margin-bottom:48px;">
+      <div>
+        <div class="eyebrow">Mão na massa</div>
+        <h1 class="title" style="margin-bottom:14px; font-size:80px; line-height:0.95;">
+          Atividade 02 —<br>
+          <span class="b">Desafio.</span>
+        </h1>
+      </div>
+      <div style="text-align:right; max-width:32ch;">
+        <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.22em; text-transform:uppercase; color:var(--slate-400); margin-bottom:8px;">Em 4 passos</div>
+        <div style="font-family:var(--font-display); font-style:italic; font-weight:300; font-size:22px; color:var(--slate-500); line-height:1.35;">
+          Experimente os diferentes modos do<br>ChatGPT em uma tarefa real.
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:24px;">
+
+      <!-- Passo 01 accent -->
+      <div style="background:var(--green); border:1px solid var(--green); border-radius:16px; padding:30px 32px; display:grid; grid-template-columns: 96px 1fr; gap:24px; align-items:center; box-shadow:0 18px 40px -22px rgba(204,252,0,0.55); position:relative;">
+        <div style="position:absolute; top:18px; right:20px; font-family:var(--font-mono); font-size:10px; letter-spacing:0.24em; text-transform:uppercase; color:var(--ink); font-weight:700;">Início →</div>
+        <div style="font-family:var(--font-display); font-weight:200; font-size:88px; line-height:0.85; color:var(--ink); letter-spacing:-0.05em; text-align:center;">01</div>
+        <div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--ink); font-weight:700; margin-bottom:8px; opacity:0.72;">Passo 01</div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--ink); line-height:1.15; margin-bottom:10px; letter-spacing:-0.015em;">Escolha uma tarefa real</div>
+          <div style="font-size:17px; color:var(--ink); opacity:0.78; line-height:1.45;">Selecione algo do <b style="color:var(--ink);">seu dia a dia</b> que pode ser apoiado por IA.</div>
+        </div>
+      </div>
+
+      <!-- Passo 02 -->
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:16px; padding:30px 32px; display:grid; grid-template-columns: 96px 1fr; gap:24px; align-items:center;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:88px; line-height:0.85; color:var(--slate-300); letter-spacing:-0.05em; text-align:center;">02</div>
+        <div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-400); font-weight:700; margin-bottom:8px;">Passo 02</div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); line-height:1.15; margin-bottom:10px; letter-spacing:-0.015em;">Crie um prompt na IA</div>
+          <div style="font-size:17px; color:var(--slate-500); line-height:1.45;">Use a <b>IA Generativa</b> para realizar a tarefa com apoio da ferramenta.</div>
+        </div>
+      </div>
+
+      <!-- Passo 03 -->
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:16px; padding:30px 32px; display:grid; grid-template-columns: 96px 1fr; gap:24px; align-items:center;">
+        <div style="font-family:var(--font-display); font-weight:200; font-size:88px; line-height:0.85; color:var(--slate-300); letter-spacing:-0.05em; text-align:center;">03</div>
+        <div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-400); font-weight:700; margin-bottom:8px;">Passo 03</div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); line-height:1.15; margin-bottom:10px; letter-spacing:-0.015em;">Teste em diferentes modos</div>
+          <div style="font-size:17px; color:var(--slate-500); line-height:1.45;">Use o <b>mesmo prompt</b> em: pensar mais tempo, investigar, estudar e aprender, e buscar na web.</div>
+        </div>
+      </div>
+
+      <!-- Passo 04 -->
+      <div style="background:var(--white); border:1px solid var(--slate-100); border-radius:16px; padding:30px 32px; display:grid; grid-template-columns: 96px 1fr; gap:24px; align-items:center; position:relative;">
+        <div style="position:absolute; top:18px; right:20px; font-family:var(--font-mono); font-size:10px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-400); font-weight:700;">Entrega ✓</div>
+        <div style="font-family:var(--font-display); font-weight:200; font-size:88px; line-height:0.85; color:var(--slate); letter-spacing:-0.05em; text-align:center;">04</div>
+        <div>
+          <div style="font-family:var(--font-mono); font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:var(--slate-400); font-weight:700; margin-bottom:8px;">Passo 04</div>
+          <div style="font-family:var(--font-display); font-weight:700; font-size:28px; color:var(--slate); line-height:1.15; margin-bottom:10px; letter-spacing:-0.015em;">Compartilhe na plataforma</div>
+          <div style="font-size:17px; color:var(--slate-500); line-height:1.45;">Analise os resultados e descreva as <b>diferenças</b> no comentário da nossa atividade.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="chrome-bot">
+    <span class="brand"><span class="dot"></span>matter academy</span>
+    <span class="page">29 / 30</span>
+  </div>
+</section>
+
+
+<!-- 30 · ENCERRAMENTO -->
+<section class="slide ink" data-screen-label="30 Encerramento">
+  <div class="green-glow" style="right:-220px;top:-120px;width:960px;height:960px;"></div>
+
+  <div class="chrome-top">
+    <div class="brand-lockup" style="gap:32px;">
+      <img src="assets/matter-academy-negative.png" class="logo" alt="Matter Academy" style="height:88px;">
+      <span class="divider" style="height:64px;"></span>
+      <img src="assets/ai-next-negative.png" class="logo" alt="AI Next" style="height:88px;">
+    </div>
+  </div>
+
+  <div class="body between" style="top:200px; bottom:160px;">
+    <div>
+      <div class="eyebrow" style="color:var(--green);">Aula 02 concluída</div>
+      <h1 class="hero" style="margin-top:40px; font-size:200px; max-width:14ch;">
+        <em>Da curiosidade</em><br>
+        à <span class="g">prática.</span><br>
+        <em>Continua.</em>
+      </h1>
+    </div>
+
+    <div style="display:grid; grid-template-columns: auto auto; gap:64px; align-items:end; padding-top:32px; border-top:1px solid rgba(245,247,245,0.18);">
+      <div>
+        <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.28em; text-transform:uppercase; color:rgba(245,247,245,.55); margin-bottom:12px;">Próxima aula</div>
+        <div style="font-family:var(--font-display); font-weight:800; font-size:80px; line-height:1; color:var(--green); letter-spacing:-0.04em;">04 / 05</div>
+      </div>
+      <div>
+        <div style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.28em; text-transform:uppercase; color:rgba(245,247,245,.55); margin-bottom:12px;">Tema</div>
+        <div style="font-family:var(--font-display); font-weight:600; font-size:36px; line-height:1.15; color:var(--paper); letter-spacing:-0.015em;">Engenharia de Prompt</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</deck-stage>
+
+
+<!-- ── Tweaks panel ───────────────────────────────────────────────── -->
+<div id="tweaks-panel">
+  <h4>Tweaks</h4>
+  <div class="tweak">
+    <label>Cor de destaque</label>
+    <select id="tw-accent">
+      <option value="#CCFC00">Verde Matter (padrão)</option>
+      <option value="#F2B441">Âmbar</option>
+      <option value="#4E7DC4">Azul</option>
+      <option value="#E0523C">Coral</option>
+    </select>
+  </div>
+  <div class="tweak">
+    <label>Numeração de rodapé</label>
+    <select id="tw-footer">
+      <option value="full">Página X / 30 (padrão)</option>
+      <option value="minimal">Só número atual</option>
+      <option value="hidden">Ocultar</option>
+    </select>
+  </div>
+  <div class="tweak">
+    <label>Rótulo da turma (rodapé)</label>
+    <input type="text" id="tw-cohort" placeholder="ex: Turma Abril 2026">
+  </div>
+  <div class="btn-row">
+    <button id="tw-reset">Reset</button>
+  </div>
+</div>
+
+<script>
+// ── Edit mode protocol ─────────────────────────────────────────────
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "accent": "#CCFC00",
+  "footer": "full",
+  "cohort": ""
+}/*EDITMODE-END*/;
+
+let tweakState = { ...TWEAK_DEFAULTS };
+
+function applyTweaks(state) {
+  document.documentElement.style.setProperty('--green', state.accent);
+  // Footer variant
+  document.querySelectorAll('.chrome-bot .page').forEach((el, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    const total = document.querySelectorAll('.chrome-bot .page').length;
+    if (state.footer === 'minimal') el.textContent = n;
+    else if (state.footer === 'hidden') el.style.display = 'none';
+    else { el.textContent = `${n} / ${String(total).padStart(2,'0')}`; el.style.display = ''; }
+  });
+  // Cohort label
+  document.querySelectorAll('.chrome-bot .brand').forEach(el => {
+    if (!el.dataset.orig) el.dataset.orig = el.innerHTML;
+    if (state.cohort && state.cohort.trim()) {
+      el.innerHTML = el.dataset.orig + ` &middot; ${state.cohort}`;
+    } else {
+      el.innerHTML = el.dataset.orig;
+    }
+  });
+}
+
+function bindTweakInputs() {
+  const a = document.getElementById('tw-accent');
+  const f = document.getElementById('tw-footer');
+  const c = document.getElementById('tw-cohort');
+  a.value = tweakState.accent;
+  f.value = tweakState.footer;
+  c.value = tweakState.cohort;
+  a.addEventListener('change', () => { tweakState.accent = a.value; applyTweaks(tweakState); persist(); });
+  f.addEventListener('change', () => { tweakState.footer = f.value; applyTweaks(tweakState); persist(); });
+  c.addEventListener('input', () => { tweakState.cohort = c.value; applyTweaks(tweakState); persist(); });
+  document.getElementById('tw-reset').addEventListener('click', () => {
+    tweakState = { ...TWEAK_DEFAULTS };
+    bindTweakInputs();
+    applyTweaks(tweakState);
+    persist();
+  });
+}
+
+function persist() {
+  try {
+    window.parent.postMessage({ type: '__edit_mode_set_keys', edits: tweakState }, '*');
+  } catch(e) {}
+}
+
+window.addEventListener('message', (e) => {
+  if (!e.data || typeof e.data !== 'object') return;
+  if (e.data.type === '__activate_edit_mode') {
+    document.getElementById('tweaks-panel').classList.add('active');
+  } else if (e.data.type === '__deactivate_edit_mode') {
+    document.getElementById('tweaks-panel').classList.remove('active');
+  }
+});
+bindTweakInputs();
+applyTweaks(tweakState);
+window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+</script>
+
+<script type="application/json" id="speaker-notes">
+[]
+</script>
+
+</body>
+</html>
